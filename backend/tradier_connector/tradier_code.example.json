@@ -1,0 +1,7 @@
+{
+  "name": "local-dev",
+  "token": "YOUR_LIVE_TRADIER_TOKEN",
+  "account_id": "YOUR_LIVE_TRADIER_ACCOUNT_ID",
+  "sandbox_token": "YOUR_SANDBOX_TRADIER_TOKEN",
+  "sandbox_account_id": "YOUR_SANDBOX_TRADIER_ACCOUNT_ID"
+}

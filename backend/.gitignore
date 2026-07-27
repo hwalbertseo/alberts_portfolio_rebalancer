@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.env
+*.env
+data/
+tradier_connector/tradier_code.json
+fmp_connector/fmp_code.json
